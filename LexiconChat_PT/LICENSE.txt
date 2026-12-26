@@ -1,0 +1,9 @@
+Lexicon language pack data.
+Dictionary data: FreeDict (spa-eng, por-eng, eng-por, fra-eng, eng-fra) and Ding de-en
+(Frank Richter, TU Chemnitz), both GNU GPL version 2 or later.
+Grammar engine data (Morph.lua, Bidix.lua): built from the Apertium project's dictionaries
+(apertium-spa, apertium-por, apertium-fra, apertium-deu, apertium-eng-spa, apertium-fra-eng,
+apertium-eng-deu; https://apertium.org), GNU GPL version 2 or later / version 3.
+This folder as a whole is distributed under the GNU GPL version 3 - see COPYING.
+Word frequencies: wordfreq (Robyn Speer), data CC BY-SA 4.0.
+Hand-made phrase and word tables: Lexicon authors.

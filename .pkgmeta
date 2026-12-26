@@ -1,0 +1,18 @@
+package-as: LexiconChat
+
+move-folders:
+  LexiconChat/LexiconChat: LexiconChat
+  LexiconChat/LexiconChat_DE: LexiconChat_DE
+  LexiconChat/LexiconChat_EN: LexiconChat_EN
+  LexiconChat/LexiconChat_ES: LexiconChat_ES
+  LexiconChat/LexiconChat_FR: LexiconChat_FR
+  LexiconChat/LexiconChat_ID: LexiconChat_ID
+  LexiconChat/LexiconChat_IT: LexiconChat_IT
+  LexiconChat/LexiconChat_PT: LexiconChat_PT
+  LexiconChat/LexiconChat_ZH: LexiconChat_ZH
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
+  - LexiconChat/tools

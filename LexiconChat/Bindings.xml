@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="LEXICONCHAT_BOX" header="LEXICONCHAT" category="ADDONS">
+    LexiconChat_ToggleBox()
+  </Binding>
+</Bindings>

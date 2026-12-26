@@ -1,0 +1,27 @@
+## Interface: 16001, 120007
+## Title: |cff4fd1c5Lexicon|r |cffe0b04aChat Translator|r
+## Notes: Translates chat both ways: other languages get English under them, and you can write back in theirs. Spanish, Portuguese, French, German, Italian, Indonesian and Chinese packs load only when you need them. Runs on its own or inside Command Center.
+## Author: Fatedfr
+## Version: 1.6.0
+## X-License: GPL-3.0, see LICENSE.txt
+## SavedVariables: LexiconChatDB
+## OptionalDeps: CommandCenter
+## IconTexture: Interface\AddOns\LexiconChat\icon.tga
+## X-CommandCenter-Module: 1
+
+Host.lua
+UI.lua
+API.lua
+Data\Detect.lua
+Data\English.lua
+Engine.lua
+Rules.lua
+Grammar.lua
+Morph.lua
+Syntax.lua
+Syntax2.lua
+Syntax3.lua
+Combine.lua
+Lexicon.lua
+ChatBox.lua
+Settings.lua

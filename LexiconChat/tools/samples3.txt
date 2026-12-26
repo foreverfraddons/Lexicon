@@ -1,0 +1,38 @@
+# adjective agreement
+en> the broken sword is very cheap
+en> I need new boots and a cheap sword
+en> the old armor is broken
+# past tense
+en> I killed the boss
+en> we died again
+en> he left the group
+en> I didn't see the quest
+en> did you find the cave?
+en> I was afk
+en> they sold the bags
+en> I have finished the quest
+# german cases / order
+en> I go with the group to the dungeon
+en> I can help you with the quest
+en> I want to buy the sword
+en> I need a new sword because I lost my sword
+en> give me the key
+# object pronouns / imperatives
+en> help me please
+en> can you invite me?
+en> I will help you
+en> wait here
+en> follow me
+en> I see you
+# incoming
+es no tengo la misión
+es ayer matamos al jefe
+es lo compré ayer
+pt eu não sei onde fica
+pt ontem eu fui na dungeon
+fr je ne sais pas où c'est
+fr j'ai tué le boss hier
+de ich habe den boss getötet
+de kann mir jemand mit der quest helfen?
+de ich kann nicht kommen, weil ich keine zeit habe
+de ich brauche das nicht

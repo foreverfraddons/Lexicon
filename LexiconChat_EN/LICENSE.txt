@@ -1,0 +1,2 @@
+Lexicon - English grammar data for the grammar engine.
+Built from the Apertium project's apertium-eng dictionary (https://apertium.org), GNU GPL version 3 - see COPYING.

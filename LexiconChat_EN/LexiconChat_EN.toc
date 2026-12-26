@@ -1,0 +1,11 @@
+## Interface: 16001, 120007
+## Title: |cff4fd1c5Lexicon|r - English grammar
+## Notes: English word forms for Lexicon's grammar engine (loaded with the first language pack).
+## Author: Fatedfr
+## Version: 1.0.0
+## X-License: GPL-3.0, see LICENSE.txt
+## LoadOnDemand: 1
+## Dependencies: LexiconChat
+## IconTexture: Interface\AddOns\LexiconChat\icon.tga
+
+Morph.lua

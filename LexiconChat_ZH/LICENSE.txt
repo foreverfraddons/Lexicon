@@ -1,0 +1,5 @@
+Lexicon language pack data - Mandarin Chinese (simplified; traditional characters are read too).
+Dictionary data: CC-CEDICT (MDBG, https://www.mdbg.net/chinese/dictionary?page=cc-cedict), CC BY-SA 4.0.
+Word segmentation frequencies: wordfreq / jieba (Robyn Speer; Sun Junyi), data CC BY-SA 4.0 / MIT.
+This folder as a whole is distributed under the GNU GPL version 3 - see COPYING.
+Hand-made phrase and word tables (official zhCN WoW names): Lexicon authors.

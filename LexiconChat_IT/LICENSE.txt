@@ -1,0 +1,7 @@
+Lexicon language pack data - Italian.
+Dictionary data: English Wiktionary via kaikki.org (Tatu Ylonen, wiktextract), CC BY-SA 4.0 and GFDL;
+Apertium apertium-eng-ita (https://apertium.org), GNU GPL.
+Grammar engine data (Morph.lua, Bidix.lua): built from apertium-ita and apertium-eng-ita, GNU GPL version 3.
+This folder as a whole is distributed under the GNU GPL version 3 - see COPYING.
+Word frequencies: wordfreq (Robyn Speer), data CC BY-SA 4.0.
+Hand-made phrase and word tables: Lexicon authors.

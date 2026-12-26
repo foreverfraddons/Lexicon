@@ -1,0 +1,11 @@
+Lexicon (LexiconChat) - chat translation addon for World of Warcraft.
+Copyright (c) 2026 Fatedfr. Open source: Lexicon is free software under the GNU GPL version 3 - see COPYING.
+Language detection data (Data/Detect.lua, Data/English.lua word lists) built from wordfreq
+by Robyn Speer, data licensed CC BY-SA 4.0 (https://github.com/rspeer/wordfreq), with SUBTLEX (Marc Brysbaert et al.),
+OpenSubtitles and others: see README.md of the repository. Data/English.lua also holds adjectives from Ding (GNU GPL 2 or later).
+The Italian and Indonesian packs use Wiktionary, the Chinese pack CC-CEDICT and jieba: see their LICENSE.txt.
+The language packs (LexiconChat_ES/PT/FR/DE) contain dictionary data from FreeDict and Ding,
+GNU GPL version 2 or later - see the LICENSE.txt and COPYING files in each pack folder.
+The grammar engine (Morph.lua, Syntax.lua, Syntax2.lua, Combine.lua) is Lexicon code; its language data
+(LexiconChat_EN and the Morph.lua / Bidix.lua files in each pack) is built from the Apertium project's
+dictionaries (https://apertium.org), GNU GPL - see the LICENSE.txt and COPYING files in those folders.

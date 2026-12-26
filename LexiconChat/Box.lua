@@ -1,0 +1,1 @@
+-- Lexicon: the separate typing window (r1) was replaced by ChatBox.lua in r2 - this file is no longer loaded.
